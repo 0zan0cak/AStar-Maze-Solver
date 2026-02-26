@@ -8,7 +8,7 @@ A fully custom-built visualization tool in Java that generates a perfect, solvab
 
 ## 🚀 The Simulation in Action
 
-_(Insert your GIF here! Show the AI solving the maze)_
+![Simulation Demo](demo.gif)
 
 ## 🧠 Core Algorithms Implemented
 
